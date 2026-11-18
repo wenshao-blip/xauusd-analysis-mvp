@@ -1069,7 +1069,7 @@
       }
     }
   },
-  "generated_at": "2026-11-18T07:03:20.152960+00:00",
+  "generated_at": "2026-11-18T07:03:40.311600+00:00",
   "shadow": {
     "model_version": "intraday-shadow-v1",
     "daily": null,
@@ -2584,9 +2584,9 @@
   },
   "shadow_error": null,
   "health": {
-    "checked_at": "2026-11-18T07:03:20+00:00",
+    "checked_at": "2026-11-18T07:03:40+00:00",
     "monitor_since": "2026-09-13T13:59:12+00:00",
-    "heartbeat": "2026-11-18T07:03:19+00:00",
+    "heartbeat": "2026-11-18T07:03:39+00:00",
     "market_time": "2026-09-24T09:24:40+00:00",
     "market_status": "mt5_error",
     "weekend": false,
@@ -2595,7 +2595,7 @@
       "id": "scheduled_session-europe-2026-11-18T07:00:00+00:00",
       "kind": "scheduled_session",
       "started_at": "2026-11-18T07:03:20+00:00",
-      "finished_at": "2026-11-18T07:03:20+00:00",
+      "finished_at": "2026-11-18T07:03:22+00:00",
       "stage": "finished",
       "code": "mt5_error",
       "report_id": null,
@@ -2695,36 +2695,36 @@
         {
           "prediction_id": "20260913T103517Z-decf6f",
           "valid_until": "2026-09-13T16:35:17+00:00",
-          "checked_at": "2026-11-18T07:03:20+00:00",
+          "checked_at": "2026-11-18T07:03:40+00:00",
           "reason": "history_error",
-          "attempts": 9532,
+          "attempts": 9533,
           "ledger": "predictions",
           "message": "历史行情读取失败，等待重试"
         },
         {
           "prediction_id": "intraday-shadow-v1-20260917-daily",
           "valid_until": "2026-09-17T22:00:00+00:00",
-          "checked_at": "2026-11-18T07:03:20+00:00",
+          "checked_at": "2026-11-18T07:03:40+00:00",
           "reason": "history_error",
-          "attempts": 8683,
+          "attempts": 8684,
           "ledger": "shadow",
           "message": "历史行情读取失败，等待重试"
         },
         {
           "prediction_id": "intraday-shadow-v1-20260922-daily",
           "valid_until": "2026-09-22T22:00:00+00:00",
-          "checked_at": "2026-11-18T07:03:20+00:00",
+          "checked_at": "2026-11-18T07:03:40+00:00",
           "reason": "history_error",
-          "attempts": 8178,
+          "attempts": 8179,
           "ledger": "shadow",
           "message": "历史行情读取失败，等待重试"
         },
         {
           "prediction_id": "intraday-shadow-v1-20260923-daily",
           "valid_until": "2026-09-23T22:00:00+00:00",
-          "checked_at": "2026-11-18T07:03:20+00:00",
+          "checked_at": "2026-11-18T07:03:40+00:00",
           "reason": "history_error",
-          "attempts": 7945,
+          "attempts": 7946,
           "ledger": "shadow",
           "message": "历史行情读取失败，等待重试"
         }
@@ -2732,10 +2732,32 @@
     },
     "runs": [
       {
+        "id": "reconcile-d8ec7253497f4d5fabde0ce0d6cfe843",
+        "kind": "reconcile",
+        "started_at": "2026-11-18T07:03:40+00:00",
+        "finished_at": "2026-11-18T07:03:40+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
+      {
+        "id": "reconcile-e6ba6a06e82642fe8557c82329b377cd",
+        "kind": "reconcile",
+        "started_at": "2026-11-18T07:03:40+00:00",
+        "finished_at": "2026-11-18T07:03:40+00:00",
+        "stage": "finished",
+        "code": "ok",
+        "report_id": null,
+        "attempts": 1,
+        "message": "完成"
+      },
+      {
         "id": "scheduled_session-europe-2026-11-18T07:00:00+00:00",
         "kind": "scheduled_session",
         "started_at": "2026-11-18T07:03:20+00:00",
-        "finished_at": "2026-11-18T07:03:20+00:00",
+        "finished_at": "2026-11-18T07:03:22+00:00",
         "stage": "finished",
         "code": "mt5_error",
         "report_id": null,
@@ -2835,28 +2857,6 @@
         "kind": "reconcile",
         "started_at": "2026-11-18T06:18:14+00:00",
         "finished_at": "2026-11-18T06:18:14+00:00",
-        "stage": "finished",
-        "code": "mt5_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "MT5读取失败，请检查终端登录和连接"
-      },
-      {
-        "id": "reconcile-dc1ddeb3874449b199033ad8938c6ac8",
-        "kind": "reconcile",
-        "started_at": "2026-11-18T06:13:14+00:00",
-        "finished_at": "2026-11-18T06:13:14+00:00",
-        "stage": "finished",
-        "code": "mt5_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "MT5读取失败，请检查终端登录和连接"
-      },
-      {
-        "id": "reconcile-5a214f948fcf47769a8f4ea09e090340",
-        "kind": "reconcile",
-        "started_at": "2026-11-18T06:08:13+00:00",
-        "finished_at": "2026-11-18T06:08:13+00:00",
         "stage": "finished",
         "code": "mt5_error",
         "report_id": null,
