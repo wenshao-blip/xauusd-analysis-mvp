@@ -1069,7 +1069,7 @@
       }
     }
   },
-  "generated_at": "2026-12-23T06:30:27.459867+00:00",
+  "generated_at": "2026-12-23T07:00:11.778404+00:00",
   "shadow": {
     "model_version": "intraday-shadow-v1",
     "daily": null,
@@ -2584,28 +2584,28 @@
   },
   "shadow_error": null,
   "health": {
-    "checked_at": "2026-12-23T06:30:27+00:00",
+    "checked_at": "2026-12-23T07:00:11+00:00",
     "monitor_since": "2026-09-13T13:59:12+00:00",
-    "heartbeat": "2026-12-23T06:30:26+00:00",
+    "heartbeat": "2026-12-23T07:00:11+00:00",
     "market_time": "2026-09-24T09:24:40+00:00",
     "market_status": "mt5_error",
     "weekend": false,
-    "last_publish_at": "2026-11-18T00:39:09+00:00",
+    "last_publish_at": "2026-12-23T06:30:32+00:00",
     "last_run": {
-      "id": "scheduled_session-europe-2026-11-18T07:00:00+00:00",
+      "id": "scheduled_session-europe-2026-12-23T07:00:00+00:00",
       "kind": "scheduled_session",
-      "started_at": "2026-11-18T07:09:40+00:00",
-      "finished_at": "2026-11-18T07:09:43+00:00",
+      "started_at": "2026-12-23T07:00:11+00:00",
+      "finished_at": "2026-12-23T07:00:11+00:00",
       "stage": "finished",
       "code": "mt5_error",
       "report_id": null,
-      "attempts": 10,
+      "attempts": 1,
       "message": "MT5读取失败，请检查终端登录和连接"
     },
     "missed_count": 16,
     "issues": [
       {
-        "key": "run_scheduled_session-europe-2026-11-18T07:00:00+00:00",
+        "key": "run_scheduled_session-europe-2026-12-23T07:00:00+00:00",
         "message": "MT5读取失败，请检查终端登录和连接"
       },
       {
@@ -2677,10 +2677,6 @@
         "message": "12-23 08:30固定报告未生成；不事后补造预测"
       },
       {
-        "key": "publish_pending",
-        "message": "GitHub上传失败，后台将重试"
-      },
-      {
         "key": "alert_delivery",
         "message": "异常提醒未送达，请检查现有通知配置"
       },
@@ -2695,42 +2691,108 @@
         {
           "prediction_id": "20260913T103517Z-decf6f",
           "valid_until": "2026-09-13T16:35:17+00:00",
-          "checked_at": "2026-12-23T06:30:27+00:00",
+          "checked_at": "2026-12-23T07:00:11+00:00",
           "reason": "history_error",
-          "attempts": 9554,
+          "attempts": 9560,
           "ledger": "predictions",
           "message": "历史行情读取失败，等待重试"
         },
         {
           "prediction_id": "intraday-shadow-v1-20260917-daily",
           "valid_until": "2026-09-17T22:00:00+00:00",
-          "checked_at": "2026-12-23T06:30:27+00:00",
+          "checked_at": "2026-12-23T07:00:11+00:00",
           "reason": "history_error",
-          "attempts": 8705,
+          "attempts": 8711,
           "ledger": "shadow",
           "message": "历史行情读取失败，等待重试"
         },
         {
           "prediction_id": "intraday-shadow-v1-20260922-daily",
           "valid_until": "2026-09-22T22:00:00+00:00",
-          "checked_at": "2026-12-23T06:30:27+00:00",
+          "checked_at": "2026-12-23T07:00:11+00:00",
           "reason": "history_error",
-          "attempts": 8200,
+          "attempts": 8206,
           "ledger": "shadow",
           "message": "历史行情读取失败，等待重试"
         },
         {
           "prediction_id": "intraday-shadow-v1-20260923-daily",
           "valid_until": "2026-09-23T22:00:00+00:00",
-          "checked_at": "2026-12-23T06:30:27+00:00",
+          "checked_at": "2026-12-23T07:00:11+00:00",
           "reason": "history_error",
-          "attempts": 7967,
+          "attempts": 7973,
           "ledger": "shadow",
           "message": "历史行情读取失败，等待重试"
         }
       ]
     },
     "runs": [
+      {
+        "id": "scheduled_session-europe-2026-12-23T07:00:00+00:00",
+        "kind": "scheduled_session",
+        "started_at": "2026-12-23T07:00:11+00:00",
+        "finished_at": "2026-12-23T07:00:11+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
+      {
+        "id": "reconcile-d3b13d01da014268867f7c003c6f121c",
+        "kind": "reconcile",
+        "started_at": "2026-12-23T06:55:30+00:00",
+        "finished_at": "2026-12-23T06:55:31+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
+      {
+        "id": "reconcile-21e0ad2f44bc424298314f55dbf6f452",
+        "kind": "reconcile",
+        "started_at": "2026-12-23T06:50:30+00:00",
+        "finished_at": "2026-12-23T06:50:30+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
+      {
+        "id": "reconcile-a0357bc41c7346a8901aff5c180fa799",
+        "kind": "reconcile",
+        "started_at": "2026-12-23T06:45:29+00:00",
+        "finished_at": "2026-12-23T06:45:29+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
+      {
+        "id": "reconcile-559eb6c0f0164ebf9a2a17d805427bad",
+        "kind": "reconcile",
+        "started_at": "2026-12-23T06:40:28+00:00",
+        "finished_at": "2026-12-23T06:40:28+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
+      {
+        "id": "reconcile-268eeafcc24046b7b03f0f573d090eae",
+        "kind": "reconcile",
+        "started_at": "2026-12-23T06:35:27+00:00",
+        "finished_at": "2026-12-23T06:35:27+00:00",
+        "stage": "finished",
+        "code": "mt5_error",
+        "report_id": null,
+        "attempts": 1,
+        "message": "MT5读取失败，请检查终端登录和连接"
+      },
       {
         "id": "reconcile-b9c6d15f3ffa4555a6de2124889018e2",
         "kind": "reconcile",
@@ -2746,7 +2808,7 @@
         "id": "reconcile-f059ab8837da455084c92c80dd88b23a",
         "kind": "reconcile",
         "started_at": "2026-12-23T06:30:27+00:00",
-        "finished_at": "2026-12-23T06:30:27+00:00",
+        "finished_at": "2026-12-23T06:30:32+00:00",
         "stage": "finished",
         "code": "ok",
         "report_id": null,
@@ -2796,72 +2858,6 @@
         "report_id": null,
         "attempts": 1,
         "message": "完成"
-      },
-      {
-        "id": "reconcile-ff3fc2efb06842998c5b7ae5ef523917",
-        "kind": "reconcile",
-        "started_at": "2026-12-23T06:15:25+00:00",
-        "finished_at": "2026-12-23T06:15:27+00:00",
-        "stage": "finished",
-        "code": "publish_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "GitHub上传失败，后台将重试"
-      },
-      {
-        "id": "reconcile-006e6ac5b1e54d729dddd131128c9023",
-        "kind": "reconcile",
-        "started_at": "2026-12-23T06:15:24+00:00",
-        "finished_at": "2026-12-23T06:15:24+00:00",
-        "stage": "finished",
-        "code": "mt5_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "MT5读取失败，请检查终端登录和连接"
-      },
-      {
-        "id": "reconcile-8aedb4b0389e429cb33d6cc2025441b3",
-        "kind": "reconcile",
-        "started_at": "2026-12-23T06:10:24+00:00",
-        "finished_at": "2026-12-23T06:10:24+00:00",
-        "stage": "finished",
-        "code": "mt5_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "MT5读取失败，请检查终端登录和连接"
-      },
-      {
-        "id": "reconcile-80eb735d9e434a0f9073b8db77d76f2f",
-        "kind": "reconcile",
-        "started_at": "2026-12-23T06:10:24+00:00",
-        "finished_at": "2026-12-23T06:10:27+00:00",
-        "stage": "finished",
-        "code": "publish_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "GitHub上传失败，后台将重试"
-      },
-      {
-        "id": "reconcile-c37c514ddd5240609cae26f5759d6416",
-        "kind": "reconcile",
-        "started_at": "2026-12-23T06:05:23+00:00",
-        "finished_at": "2026-12-23T06:05:23+00:00",
-        "stage": "finished",
-        "code": "mt5_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "MT5读取失败，请检查终端登录和连接"
-      },
-      {
-        "id": "reconcile-501642e7810144148062a758438e5c81",
-        "kind": "reconcile",
-        "started_at": "2026-12-23T06:05:23+00:00",
-        "finished_at": "2026-12-23T06:05:26+00:00",
-        "stage": "finished",
-        "code": "publish_error",
-        "report_id": null,
-        "attempts": 1,
-        "message": "GitHub上传失败，后台将重试"
       }
     ],
     "scope": "最近7日、仅监测启用后的时点；公共页面为上传快照"
